@@ -1,0 +1,9 @@
+{
+  "cssTheme": "Minimal",
+  "theme": "moonstone",
+  "enabledCssSnippets": [
+    "task-backlink",
+    "Colored Sidebar Items",
+    "CyanVoxel's General Tweaks"
+  ]
+}
